@@ -16,6 +16,7 @@ class Utils implements Serializable {
     steps.sh """
       set -eux
       echo "SIMULATED XLR FEEDBACK"
+      echo "releaseId=${releaseId}"
       echo "image=${imageWithSha}"
       echo "values=${valueArtifactUrls}"
     """

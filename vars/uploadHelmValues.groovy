@@ -19,8 +19,8 @@ def call(Closure body) {
 
   sh """
     set -eux
-    test -d ${valuesLoc} || echo "WARNING: ${valuesLoc} not found"
-    ls -la ${valuesLoc} || true
+    test -d ${valuesLoc}
+    ls -la ${valuesLoc}
   """
 
   return [
